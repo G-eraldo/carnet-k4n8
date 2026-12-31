@@ -18,6 +18,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.2.2",
+          "buildVersion": "11",
+          "date": "2026-12-31",
+          "localizedDescription": "Pistes : copier une orientation SEO prête à coller dans le projet T3 Code du site.",
+          "downloadURL": "https://g-eraldo.github.io/carnet-k4n8/Carnet.ipa",
+          "size": 237263,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.2.1",
           "buildVersion": "10",
           "date": "2026-12-31",
