@@ -18,6 +18,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.2.1",
+          "buildVersion": "10",
+          "date": "2026-12-31",
+          "localizedDescription": "Pistes donne une orientation SEO par site d’affiliation, à partir de Search Console.",
+          "downloadURL": "https://g-eraldo.github.io/carnet-k4n8/Carnet.ipa",
+          "size": 230765,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.2.0",
           "buildVersion": "9",
           "date": "2026-12-31",
