@@ -1,0 +1,37 @@
+{
+  "name": "Carnet",
+  "subtitle": "Search Console, GA4 et commissions",
+  "description": "Source privée de Carnet. L’app demande le mot de passe du dashboard avant d’afficher les données.",
+  "iconURL": "https://g-eraldo.github.io/carnet-k4n8/icon.png",
+  "website": "https://dashboard.lafabriqueducode.fr",
+  "tintColor": "#3D5A99",
+  "nsfw": false,
+  "apps": [
+    {
+      "name": "Carnet",
+      "bundleIdentifier": "fr.lafabriqueducode.carnet",
+      "developerName": "La Fabrique du Code",
+      "subtitle": "GSC, GA4 et gains",
+      "localizedDescription": "Suivi Search Console, Google Analytics et commissions. Connexion dashboard requise.",
+      "iconURL": "https://g-eraldo.github.io/carnet-k4n8/icon.png",
+      "tintColor": "#3D5A99",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.1.0",
+          "buildVersion": "5",
+          "date": "2026-12-31",
+          "localizedDescription": "Données en direct après connexion, session mémorisée 30 jours.",
+          "downloadURL": "https://g-eraldo.github.io/carnet-k4n8/Carnet.ipa",
+          "size": 205051,
+          "minOSVersion": "18.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    }
+  ],
+  "news": []
+}
