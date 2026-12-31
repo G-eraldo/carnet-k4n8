@@ -18,6 +18,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.3.0",
+          "buildVersion": "12",
+          "date": "2026-12-31",
+          "localizedDescription": "Pistes regroupe jusqu’à trois priorités SEO, explique leur classement et détaille les signaux par site. Copiez le diagnostic pour T3 et consultez les clics affiliés mesurés par GA4.",
+          "downloadURL": "https://g-eraldo.github.io/carnet-k4n8/Carnet.ipa",
+          "size": 253049,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.2.2",
           "buildVersion": "11",
           "date": "2026-12-31",
