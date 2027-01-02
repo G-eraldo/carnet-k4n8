@@ -18,6 +18,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.4.1",
+          "buildVersion": "14",
+          "date": "2027-01-02",
+          "localizedDescription": "Nouvelle icône pour actualiser les données depuis l’accueil, Search, Analytics et le détail de chaque site.",
+          "downloadURL": "https://g-eraldo.github.io/carnet-k4n8/Carnet.ipa",
+          "size": 270236,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.4.0",
           "buildVersion": "13",
           "date": "2027-01-02",
