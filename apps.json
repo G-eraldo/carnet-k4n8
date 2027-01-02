@@ -1,6 +1,6 @@
 {
   "name": "Carnet",
-  "subtitle": "Search Console, GA4 et commissions",
+  "subtitle": "Search Console, Umami et commissions",
   "description": "Source privée de Carnet. L’app demande le mot de passe du dashboard avant d’afficher les données.",
   "iconURL": "https://g-eraldo.github.io/carnet-k4n8/icon.png?v=2",
   "website": "https://dashboard.lafabriqueducode.fr",
@@ -11,12 +11,21 @@
       "name": "Carnet",
       "bundleIdentifier": "fr.lafabriqueducode.carnet",
       "developerName": "La Fabrique du Code",
-      "subtitle": "GSC, GA4 et gains",
-      "localizedDescription": "Suivi Search Console, Google Analytics et commissions. Connexion dashboard requise.",
+      "subtitle": "GSC, Umami et gains",
+      "localizedDescription": "Suivi Search Console, Umami et commissions. Connexion dashboard requise.",
       "iconURL": "https://g-eraldo.github.io/carnet-k4n8/icon.png?v=2",
       "tintColor": "#3D5A99",
       "category": "utilities",
       "versions": [
+        {
+          "version": "1.4.0",
+          "buildVersion": "13",
+          "date": "2027-01-02",
+          "localizedDescription": "Umami remplace GA4 : visiteurs, visites et visiteurs en ligne, clics partenaires par page et par partenaire avec leur taux, pages lues sans clic, pages d’entrée, canaux, sites référents et visites venant des IA.",
+          "downloadURL": "https://g-eraldo.github.io/carnet-k4n8/Carnet.ipa",
+          "size": 267619,
+          "minOSVersion": "18.0"
+        },
         {
           "version": "1.3.0",
           "buildVersion": "12",
